@@ -57,7 +57,7 @@
     "@playwright/test": "^1.66.0",
     "@semantic-release/commit-analyzer": "^14.0.0",
     "@semantic-release/exec": "^8.0.1",
-    "@semantic-release/github": "^13.0.0",
+    "@semantic-release/github": "^13.0.2",
     "@semantic-release/release-notes-generator": "^15.0.1",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@types/node": "^26.6.5",
@@ -73,7 +73,7 @@
     "stylelint-config-standard": "^41.1.0",
     "svelte": "^5.62.0",
     "typescript": "^7.1.2",
-    "vite": "^8.4.4",
+    "vite": "^8.4.5",
     "vite-plugin-compression2": "^2.5.3"
   },
   "peerDependencies": {
